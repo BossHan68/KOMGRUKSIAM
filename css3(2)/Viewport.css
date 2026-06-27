@@ -1,0 +1,30 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 100vh;
+    width: 100vw;
+    padding: 2rem;
+    padding-top: 15rem;
+}
+header h1{
+   font-size: 3rem;
+
+}
+header p{
+    margin: 1rem 0;
+}
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    background-color: rgb(222, 222, 222);
+    color: black;
+    padding: 0.79rem 2rem;
+
+}

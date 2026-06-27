@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การกำหนดวัตถุลอยด้วยๅ float</title>
+     <!-- <style>
+        img{
+            width: 300px;
+           
+        }
+        .box1 img{
+            float: left;
+        }
+        .box2 img{
+            float: right;
+        }
+        .box3 img{
+            float:none
+        }
+     </style> -->
+       
+     <style>
+        *{
+            box-sizing: border-box;
+        }
+        .container{
+            width: 960px;
+            margin: 30px auto;
+        }
+        body{
+            line-height: 1.4em;
+        }
+        .box{
+            background: white;
+            border: 1px solid black;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        #box-2{
+            float: left;
+            width: 70%;
+        }
+        #box-3{
+            float: right;
+            width: 30%;
+        }
+        /* ถ้าเราไม่อยากให้เกิดลอยกัน*/
+        .clr{
+            clear: both;
+        }
+
+
+        /* <!-- การกำหนด style ให้ link  --> */
+        a{
+           text-decoration: none;/*ไม่มีขีดเส้นใต้*/
+        }
+        a:link{
+            color: blue;
+        } /*ทียังไม่ถูกคลิก*/
+        a:hover{
+            text-decoration: underline;/*เพิ่มขีดเส้นใต้*/
+            color: red;
+            background-color: rgb(150, 167, 167);
+        } /*เมื่อเอาเทาส์ไปวาง*/
+        a:visited{
+            color: black;
+        } /*แสดงที่ถูกคลิกเข้าไปแล้ว*/
+        a:active{
+            background-color: black;
+            color: rgb(255, 4, 4);
+        } /*ขณะที่ถูกคลิก/ถ้าอยากจะรูัลองไปกดค้างยังไม่ได้กด*/
+
+
+        /* <!-- inline,block  --> */
+        li{
+            display: inline;/*เรียงแนวนอน*/
+        }
+        li a{
+            padding-right: 20px; /*นระยะห่างข้อความ*/
+        }
+        a:link{
+            text-decoration: none;
+        }
+        .box11{
+            width: 30%;
+            box-sizing: border-box; /*ให้คำนวนตามจริง*/
+            display: inline-block;
+            padding: 20px;
+            background-color: #f4f4f4
+            
+        }
+        .img1{
+            border: 1px dashed#000;
+        }
+        img{
+            width: 150px;
+        }
+        .img-1{
+            visibility: hidden;/*ทำให้รูปซ้อนกัน*/
+        }
+        .img-2{
+            visibility: hidden;
+
+        }
+     </style>
+</head>
+<body>
+    <!-- <div class="box1">
+        <p>
+            <img src="https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe omnis quas ab, doloribus rem voluptatem necessitatibus quae, aliquid ipsa debitis aperiam dolores deserunt amet iste voluptas culpa porro accusantium labore.
+        </p>
+    </div>
+    <div class="box2">
+        <p>
+            <img src="https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum incidunt ullam ducimus, porro aut voluptatum natus beatae voluptatem neque. Quia commodi voluptates, voluptatibus consectetur ea iusto officia itaque tenetur a!
+
+        </p>
+    </div>
+    <div class="box3">
+        <p>
+            <img src="https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis maxime alias dolor aspernatur quod tempora quam, accusamus illo voluptatum, sit molestiae ut repudiandae. Quis ipsa officia nulla ut porro incidunt!
+        </p>
+    </div> -->
+  <div class="container">
+    <div id="box-1"class="box">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti a eos voluptatibus eius libero cum animi modi repellendus explicabo similique. Laborum laboriosam neque nisi earum consequuntur natus consectetur, error exercitationem.</p>
+    </div>
+    <div id="box-2" class="box">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti a eos voluptatibus eius libero cum animi modi repellendus explicabo similique. Laborum laboriosam neque nisi earum consequuntur natus consectetur, error exercitationem.</p>
+    </div>
+    <div id="box-3" class="box">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti a eos voluptatibus eius libero cum animi modi repellendus explicabo similique. Laborum laboriosam neque nisi earum consequuntur natus consectetur, error exercitationem.111111</p>
+    </div>
+    <div class="clr"></div>
+     <div id="box-4" class="box">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti a eos voluptatibus eius libero cum animi modi repellendus explicabo similique. Laborum laboriosam neque nisi earum consequuntur natus consectetur, error exercitationem.</p>
+    </div>
+  </div>
+
+
+    <!-- การกำหนด style ให้ link  -->
+     <a href="/home">Home</a>
+     <a href="https://www.google.com/">Google</a>
+     <a href="https://www.youtobe.com/">Youtobe</a>
+     <a href="/about">About</a>
+
+    <!-- inline,block  -->
+     <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Page</a></li>
+        <li><a href="#">Contact</a></li>
+     </ul>
+     <hr>
+     <div class="box11">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque, quo? Minima excepturi exercitationem ratione ducimus similique perspiciatis totam nemo inventore, ullam optio iusto quos molestias praesentium ipsa reiciendis reprehenderit perferendis.</p>
+     </div>
+      <div class="box11">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque, quo? Minima excepturi exercitationem ratione ducimus similique perspiciatis totam nemo inventore, ullam optio iusto quos molestias praesentium ipsa reiciendis reprehenderit perferendis.</p>
+     </div>
+      <div class="box11">
+        <h1>Title</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque, quo? Minima excepturi exercitationem ratione ducimus similique perspiciatis totam nemo inventore, ullam optio iusto quos molestias praesentium ipsa reiciendis reprehenderit perferendis.</p>
+     </div>
+     <!-- visibility -->
+      <div class="img1">
+        <img class="img-1" src="img/p1.jpg" alt="">
+        <img class="img-2" src="img/p3.jpg" alt="">
+      </div>
+</body>
+</html>

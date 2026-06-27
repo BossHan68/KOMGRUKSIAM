@@ -1,0 +1,33 @@
+.grid-container{
+    display: grid;
+    /* grid-template-rows: 100px 100px 100px 100px; */
+       grid-template-rows: repeat(3,100px);
+
+    /* grid-template-columns: auto auto auto; อยากแสดงกี่แถวตามมีเราระบุ */
+    grid-template-columns: repeat(3,auto);/*(จะเขียนแบบที่1ก็ได้ grid-template-columns: auto auto auto;)*/
+}
+.item{
+    padding: 3rem;
+    border: 1px solid #ccc;
+    background-color: yellowgreen;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ในเมื่อมีหลายitem ก็เลยใช้first-child ระบุitemแรก*/
+/* .item:first-child{
+    background-color: orange;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-column: 1/4;
+}*/
+.item:last-child{
+    grid-column: 2/span;
+} 
+
+/*แถว*/
+.item:first-child{
+    grid-row-start: 1;
+    grid-row-end: 5;
+}

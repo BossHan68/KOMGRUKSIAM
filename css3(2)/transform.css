@@ -1,0 +1,26 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    margin: 100px;
+
+    /*ย้ายตำแหน่งกล่อง */
+    /* transform: คือ การย้ายตำแหน่งกล่อง; */
+    /* transform: translate(300px, 200px); x,y */
+    /* transform: translateX(300px); x */
+    /* transform: translateY(200px); y */
+
+    /* rotate คือ การหมุนกล่อง; */
+    /* transform: rotatex(45deg); หมุนกล่องx */
+    /* transform: rotatey(45deg); หมุนกล่องy */
+    /* transform: rotate(45deg); /*หมุนกล่องx-y */
+
+    /* scale คือ การขยายกล่อง */
+    /* transform: scale(2.2); ขยายกล่อง */ 
+
+    /* skew  คือ การเอียงกล่อง */
+    /* transform: skew(20deg, 10deg); เอียงกล่องx,y */
+    /* transform: skewX(20deg); เอียงกล่องx  */
+    /* transform: skewY(20deg); /*เอียงกล่องy */
+}

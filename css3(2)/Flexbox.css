@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+/* flex-containerค่าเริ่มต้นจัดเรียงแนวนอน */
+.flex-container{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    flex-direction: row;/*แนวนอนปกติ*/    
+    /* flex-direction: row-reverse;แนวนอนฝั่งขวา */
+    /* flex-direction: column;แนวตั้ง */
+    /* flex-direction: column-reverse;แนวตั้งแบบสลับกล่อง */
+    /* flex-wrap: wrap; คือทำให้ส่วนเกิน อยู่ในกรอบ ไม่ออกนอกลู่ */
+    /* justify */
+    /* justify-content: flex-start;ปรับเนื้อหายู่ข้างซ้าย */
+    /* justify-content: flex-end; ขวา */
+    /* justify-content: center;กลาง */
+     justify-content: space-around;/*ระยะห่างซ้าย ขวา*/
+    /* align-items */
+    height: 50vh;
+    align-items: center;/* = จัดกล่องลูกให้อยู่ ตรงกลางแนวตั้ง*/
+    /* align-items: flex-start; = กล่องลูกอยู่ บนสุด
+    align-items: flex-end; = กล่องลูกอยู่ ล่างสุด
+    align-items: stretch; = กล่องลูกจะ ยืดเต็มความสูง */
+
+     
+
+}
+.item{
+    background-color: orange;
+    border: 1px solid black;
+    width: 200px;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 15px;
+}
+/* .item-2{
+   flex-basis: 500px; /*กำหนดยืดหยืดหยุ่นเริ่มต้น*/
+
+/* .item-3{
+   flex-shrink: 2;
+}
+.item-1{
+    flex-shrink: 3;
+} */
+
+/* .item-2{
+    flex-grow: 2; /*ให้ขยาย2เท่า*/
+
+
+
+

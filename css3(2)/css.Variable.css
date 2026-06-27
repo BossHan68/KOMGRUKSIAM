@@ -1,0 +1,29 @@
+:root{
+    /* --box:3px solid rgb(238, 143, 0); */
+    --box:var(--spacing) solid rgb(238, 143, 0);
+    --theme-color:yellow;
+    --shadow:1px 5px var(--theme-color);
+    --spacing:20px; /*เว้นระยะขอบ*/
+    --font: 40px;
+}
+
+
+.box1{
+   border: var(--box); 
+   background-color: var(--theme-color);
+   margin: var(--spacing);
+   box-shadow: var(--shadow);
+   font-size: var(--spacing);
+}
+.box2{
+   border: var(--box); 
+   margin: var(--spacing);
+}
+.box3{
+   border: var(--box);
+   margin: var(--spacing); 
+   box-shadow: var(--shadow);
+}
+/* body{
+    background-color: gray --theme-color;
+} */

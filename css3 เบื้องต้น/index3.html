@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css unit Example</title>
+    <link rel="stylesheet" href="style3.css">
+    <!-- การใช้google font  -->
+   <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet"> -->
+    <!-- หน่วยแบบ Relative 100% -->
+    <!-- <style>
+        p{
+            font-size: 100%;
+
+         }
+     หน่วยแบบ Absolute 10pt
+        .message{
+            font-size: 10pt;
+        }  
+    </style> -->
+    <!-- <style>
+        html{
+            font-size: 20px;
+        }
+        /* ทำให้root 2 เท่าของelemant*/
+        div{
+            font-size: 2rem;
+        }
+        /* ก็คือ20คูณ2 = 40 นี้คือขนาด*/
+    </style> -->
+
+    <!-- em  -->
+     <!-- <style>
+        body{
+            font-size: 10px;
+        }
+        div{
+            font-size: 2em;
+        }
+     </style> -->
+
+     <!-- Universal Selector	*	เลือก ทุก element ในหน้าเว็บ -->
+      <!-- <style>
+        #title{
+            color: palevioletred;
+            font-family: monospace;
+        }
+        .message{
+            color: green;
+            /* หลายๆfont มาระบุกัน ถ้าfont ที่1ไปรันในเบาว์เซอรแล้วไม่รองรับ ก็วิ่งไปยังfontถัดไป */
+            font-family: 'Courier New', Courier, monospace;
+        }
+        h1{
+            color: brown;
+        }
+        /* *เลือก ทุก element */
+        /* เรียกกันว่าเครื่องหมายสตาร์* */
+        *{
+            background-color: antiquewhite;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: monospace;
+        }
+      </style> -->
+      <!-- กำหนดขนาดฟอนต์ -->
+      <!-- กำหนดความหนาข้อความ -->
+      <style>
+        .message{
+            font-size: xx-small;
+            color: brown;
+            font-weight: bold;
+        }
+        /* กำหนดสี */
+        .title{
+            color:hsl(63, 94%, 44%);
+        }
+        div{
+            color: rgb(0, 255, 34);
+        }
+        *{
+            font-size: 25px;
+            background-color: rgb(0,0,0);
+        }
+      </style>
+
+</head>
+<body>
+    <!-- <p>css3</p>
+    <p class="message">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa maiores nihil nulla commodi doloribus illum, quibusdam ratione, exercitationem modi pariatur recusandae, voluptas a veniam! Repudiandae error reprehenderit consequuntur tenetur ab?</p> -->
+
+    <!-- ตัวอย่างการใช้ root elemment -->
+    <!-- <div>CSS3</div>
+    <div>CSS3</div>
+    <div>CSS3</div>
+    <div>CSS3</div> -->
+
+    <!-- ตัวอย่างการใช้ em elemment -->
+<!-- | `<div>` ระดับ | พ่อแม่มีขนาด  | `font-size: 2em` คำนวณได้จริง |
+| ------------- | ------------- | ----------------------------- |
+| ชั้น 1        | `body` 10px   | 2 × 10px = **20px**           |
+| ชั้น 2        | ชั้น 1 = 20px | 2 × 20px = **40px**           |
+| ชั้น 3        | ชั้น 2 = 40px | 2 × 40px = **80px**           |
+| ชั้น 4        | ชั้น 3 = 80px | 2 × 80px = **160px**          | -->
+    <!-- <div>
+        test1
+        <div>
+            test2
+            <div>
+                test3
+                <div>test4
+                  
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Universal Selector  -->
+     <h1>kongruksiam</h1>
+     <p class="message">Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus incidunt, explicabo possimus saepe cum beatae suscipit deleniti laboriosam consequuntur. Dolores, dolor optio tempora atque voluptatum non! Similique illum minima animi.</p><hr>
+     <h1>CSS3</h1>
+     <!-- คีย์ลัด
+     p.title 
+     <p class="title"></p>
+     p.class 
+     <p class="class"></p>
+     p.id 
+     <p class="id"></p> -->
+     <p class="title">
+        ดีครับนี้คือข้อความทดลองสามารถอ่านได้ฟรีLorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, dolores repellendus veniam officiis totam minima. Qui facere, nam dolorum voluptates obcaecati corrupti officia ea dolorem fugit ad fuga veniam eveniet.
+     </p><hr>
+     <div style="border: 1px solid black;" width="500px" heght="500px">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Inventore, deserunt at accusantium dolorum pariatur aperiam aut iure cupiditate nostrum nam natus cum facere! Voluptas est rem modi odit iste suscipit?
+     </div><hr>
+     <form action="">name</form>
+     <input type="text" placeholder="name?">
+</body>
+</html>

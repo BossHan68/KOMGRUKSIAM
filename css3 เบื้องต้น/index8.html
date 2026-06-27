@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow</title>
+
+    <style>
+    
+        .a{
+            width: 200px;
+            height: 100px;
+            border: 3px dotted red;
+            padding-bottom: 50%;
+            overflow: visible; /*แสดงข้อมูลทั้งหมด*/
+        }
+         .b{
+            width: 200px;
+            height: 100px;
+            border: 3px dotted red;
+            padding-bottom: 50%;
+            overflow: hidden; /*ซ้อนข้อมูลที่เกิน*/
+        }
+         .c{
+            width: 200px;
+            height: 100px;
+            border: 3px dotted red;
+            padding-bottom: 50%;
+            
+            overflow: scroll; /*ให้มีscroll bar แสดงผลเมื่อมีข้อมูลเกิน*/
+          /*overflow-x: scroll;
+            overflow-y: scroll; */
+
+            
+        }
+         .d{
+            width: 200px;
+            height: 100px;
+            border: 3px dotted red;
+            padding-bottom: 50%;
+            overflow: auto;
+            
+        }
+        img{
+            width: 200px;
+            height: 200px;
+            box-shadow: -10px -10px 10px 5px red ; /*กำหนดเงาด้วย box-shadow*/
+        }
+        
+        img:hover{
+            cursor: help;/*เมื่อเอาเมาส์ไปชี้ cursor จะเปลี่ยนตามที่เราตั้งไว้*/
+        
+        }
+        li{
+            cursor: pointer;
+        }
+        /* <!-- กำหนดเงาด้วย box-shadow --> */
+        div,h1{
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            box-shadow: 5px 5px 5px 1px black,
+                        -5px -5px 5px 1px orange;
+            /* 5px (ตัวแรก) → offset-x: ระยะเลื่อนของเงาในแนวนอน (ขวา 5px)
+
+            5px (ตัวที่สอง) → offset-y: ระยะเลื่อนของเงาในแนวตั้ง (ล่าง 5px)
+
+            5px (ตัวที่สาม) → blur-radius: ความเบลอของเงา (ค่ามาก = เงานุ่มขึ้น)
+
+            1px (ตัวที่สี่) → spread-radius: ขยายขนาดของเงา (ค่ามาก = เงากว้างขึ้น)
+
+             black → สีของเงา */
+         }
+          /* การกำหนดความทึกวัตถุด้วย opacity  */
+          
+             .p1{
+                opacity: 0.5;
+             }
+             .p2{
+                opacity: 0;
+             }
+             .p3{
+                opacity: 1;
+             }
+             img:hover{
+                opacity: 0.1;
+             }
+             h1{
+                opacity: 0.7;
+             }
+             
+            
+    </style>
+</head>
+<body>
+    <div class="a">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem distinctio similique nihil laborum deleniti, at et cumque, illum consequatur, ea enim. Eius magnam ab temporibus architecto non, debitis quidem natus cupiditate maxime praesentium, totam, qui asperiores nulla corporis fugit. Nam ipsam aut qui facere suscipit ullam atque nesciunt velit, aspernatur sit quibusdam quae neque modi nulla obcaecati illum autem numquam cumque sunt, provident laborum. Expedita laborum vel, quo, provident quasi reiciendis excepturi in sint veritatis nostrum molestias consectetur natus totam? Voluptate facilis eos assumenda perspiciatis, molestiae vero iure cumque sint id fugiat rerum! Tenetur, deserunt voluptas molestiae animi eius dolorum.
+    </div><hr>
+     <div class="b">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem distinctio similique nihil laborum deleniti, at et cumque, illum consequatur, ea enim. Eius magnam ab temporibus architecto non, debitis quidem natus cupiditate maxime praesentium, totam, qui asperiores nulla corporis fugit. Nam ipsam aut qui facere suscipit ullam atque nesciunt velit, aspernatur sit quibusdam quae neque modi nulla obcaecati illum autem numquam cumque sunt, provident laborum. Expedita laborum vel, quo, provident quasi reiciendis excepturi in sint veritatis nostrum molestias consectetur natus totam? Voluptate facilis eos assumenda perspiciatis, molestiae vero iure cumque sint id fugiat rerum! Tenetur, deserunt voluptas molestiae animi eius dolorum.
+    </div><hr>
+     <div class="c">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem distinctio similique nihil laborum deleniti, at et cumque, illum consequatur, ea enim. Eius magnam ab temporibus architecto non, debitis quidem natus cupiditate maxime praesentium, totam, qui asperiores nulla corporis fugit. Nam ipsam aut qui facere suscipit ullam atque nesciunt velit, aspernatur sit quibusdam quae neque modi nulla obcaecati illum autem numquam cumque sunt, provident laborum. Expedita laborum vel, quo, provident quasi reiciendis excepturi in sint veritatis nostrum molestias consectetur natus totam? Voluptate facilis eos assumenda perspiciatis, molestiae vero iure cumque sint id fugiat rerum! Tenetur, deserunt voluptas molestiae animi eius dolorum.
+    </div><hr>
+     <div class="d">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem distinctio similique nihil laborum deleniti, at et cumque, illum consequatur, ea enim. Eius magnam ab temporibus architecto non, debitis quidem natus cupiditate maxime praesentium, totam, qui asperiores nulla corporis fugit. Nam ipsam aut qui facere suscipit ullam atque nesciunt velit, aspernatur sit quibusdam quae neque modi nulla obcaecati illum autem numquam cumque sunt, provident laborum. Expedita laborum vel, quo, provident quasi reiciendis excepturi in sint veritatis nostrum molestias consectetur natus totam? Voluptate facilis eos assumenda perspiciatis, molestiae vero iure cumque sint id fugiat rerum! Tenetur, deserunt voluptas molestiae animi eius dolorum.
+    </div><hr>
+
+    <!-- cursor style  -->
+    <!-- มีหลายรูปแบบแต่จะยกตัวอย่างที่ใช้บ่อยที่สุด -->
+     <img src="img/p2.jpg" alt="">
+     <a href="http://" target="_blank" rel="noopener noreferrer">Google</a>
+     <ul>
+        <li>a</li>
+        <li>b</li>
+        <li>c</li>
+     </ul>
+
+     <!-- กำหนดเงาด้วย box-shadow -->
+      <div></div>
+      <!-- <h1>bossssss</h1> -->
+
+
+       <!-- การกำหนดความทึกวัตถุด้วย opacity -->
+        <img class="p1" src="img/p1.jpg" alt="">
+        <img class="p2" src="img/p2.jpg" alt="">
+        <img class="p3" src="img/p3.jpg" alt="">
+        <h1 class="title">boxxxx</h1>
+</body>
+</html>

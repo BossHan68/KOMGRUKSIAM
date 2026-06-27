@@ -1,0 +1,16 @@
+li{
+    padding: 0.25rem;
+    margin: 0.25rem;
+    list-style: none;
+}
+box-1{
+    border: var(--box);
+    background-color: yellowgreen;
+}
+.box-2{
+    border: var(--box);
+}
+.box-3{
+    border: var(--box);
+    background-color: var(--theme-color);
+}

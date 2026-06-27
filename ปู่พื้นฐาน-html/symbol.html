@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIML Entity </title>
+</head>
+<body>
+    <!-- ทำอักษรพิเศษ -->
+    <h1 align="center">HTML Entity | Symbol</h1>
+    <p>kongruksiam                              studie</p>
+    <p>kongruksiam&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;studie</p>
+    5&gt;2
+    5&gt;5
+    <p> &empty; ห้ามเข้าสถานที่แห่งนี้</p>
+    <p> &copy; kongruksiam2025</p>
+    <p> &reg; เครื่องหมายการค้า</p>
+    <p> &yen;</p>
+    <p> &pound;</p>
+    <p> &euro;</p>
+    <a href="https://tools.w3cub.com/html-entities" target="_blank">กดที่นี้ ดูอักษรพิเศษ</a>
+
+    <h1 align="center">HTML Video</h1>
+    <div style="display: flex; justify-content: center;">
+        <video align="center"controls >
+           <source src="video/376f04d3-fbed-4c71-9cd1-efe50f530004.mp4" type="video/mp4">
+        </video>
+    
+         <iframe src="https://www.youtube.com/embed/hPg1-WsKVAE?si=aL3gPRhtd8P2Ho4d" frameborder="0" width="400px" height="400px"></iframe>
+         <iframe
+            width="650"
+            height="300"
+            src="https://www.youtube.com/embed/I-j_SMn8RRc?autoplay=1&mute=1&loop=1&playlist=I-j_SMn8RRc"
+            frameborder="0"
+            allow="autoplay; encrypted-media" 
+            allowfullscreen>
+        </iframe>
+    
+    <!-- รายละเอียดกับวิดีโอ -->
+    <!--autoplay = ให้เล่นวิดีโออัตโนมัติเมื่อโหลดหน้าเว็บ
+
+        muted = ต้องใส่เพื่อให้ autoplay ทำงานในเบราว์เซอร์ส่วนใหญ่ (โดยเฉพาะ Chrome และ Safari)
+
+        loop = เล่นซ้ำเรื่อย ๆ
+
+        controls (ไม่ใส่ไว้ในตัวอย่างข้างบน) = ถ้าต้องการให้ผู้ใช้ควบคุมวิดีโอ เช่น หยุด/เล่น/เลื่อน-->
+    
+    </div> 
+    
+    <h2>เล่นเสียงซาวด์เอฟเฟกต์</h2>
+
+<!-- ปุ่มสำหรับเล่นเสียง -->
+<button onclick="document.getElementById('sound1').play();">เล่นเสียง</button>
+
+<!-- แท็ก audio -->
+<audio controls>
+    <source src="sound/elemental-magic-spell-impact-outgoing-228342.mp3" type="audio/mp3">
+    เบราว์เซอร์ของคุณไม่รองรับการเล่นเสียง
+</audio>
+</body>
+</html>

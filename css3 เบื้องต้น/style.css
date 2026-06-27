@@ -1,0 +1,9 @@
+/* <h1 class="title">kongruksiam</h1> ปรับให้สีชมพู  */
+h1.title{
+    color: pink;
+}
+/* <p id="message"> ใส่สีข้อความ  */
+p#message{
+    color: aqua;
+}
+

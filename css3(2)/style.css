@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(222, 222, 244);
+    color: black;
+    text-align: center;
+    padding: 100px;
+}
+header{
+    background-color: black;
+    color: white;
+    height: 100vh;
+    
+}
+h1{
+    display: none;
+
+}
+/* smartphone  */
+@media only screen and  (max-width:500px){
+    /* เมื่อเราปรับหน้าจอต่ำ500px จะเปลี่ยนเป็นสีแดง */
+    body{
+        background-color: red;
+    }
+    /* ทำให้มันแสดง */
+    #smartphone h1{
+        display: block;
+    }
+}
+/* teblets */
+@media (min-width:501px) and (max-width:768px) {
+    body{
+        background-color: aqua;
+    }
+    #tablets h1{
+        display: block;
+    }   
+}
+/* Laptop , Dektob */
+@media (min-width:769px) and (max-width:1200px){
+    body{
+    background-color: yellow;
+    } 
+    #narmal h1{
+       display: block;
+    }    
+}
+/* widesscreen */
+@media (min-width:1201px){
+body{
+    background-color: blue;
+    }
+    #widesscreen h1{
+    display: block;
+    }
+}
+/*  landscape หน้าจอแนวนอน */
+@media(max-height:500px){
+    body{
+        background-color: gray;
+    }
+    #landscape h1{
+        display: block;
+    }
+}

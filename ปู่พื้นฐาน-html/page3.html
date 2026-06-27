@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- เดียวมาสร้างstyleเส้นขอบเพื่อให้เห็นภาพdivกับspan -->
+     <!--จะเห็นเส้นขอบได้ชัดว่า span จะกินพื้นทีตามเนื้อหาเขาเรียกว่าinline
+      ส่วนdivคือกินพื้นที่เต็ม(block)--สรุปถ้าเราจะยืดเนื้อหาให้เต็มจอก็ใช้div-ถ้ามีพื้นทีออ้างอิงตามเนื้อหาก็ใช้span-->
+    <style>
+        div{
+            border: 1px solid red;
+        }
+        span{
+            border: 1px solid gray;
+        }
+    </style>
+</head>
+<body>
+    <h1>รายการสินค้า</h1>
+    <!-- <table>คือเราจะสร้างตาราง</table> -->
+    <!-- cellpadding= ขยายภานในให้มาก cellspacing = ขยายขอบให้มาก  -->
+    <table border="5" cellpadding="10" cellspacing="10">
+        <!-- <thead></thead>คือ กำหนดหัวตาราง -->
+        <thead bgcolor="grey">
+            <!-- <th></th> คือ เนื้อหาจะแสดงในหัวตาราง  -->
+            <th>รหัสสินค้า</th>
+            <th>ภาพสินค้า</th>
+            <th>ชื่อสินค้า</th>
+            <th>ราคา</th>
+            <th>ดำเนินการ</th>
+        </thead>
+        <!-- <tbody></tbody>คือ กำหนดกลุ่มเนื้อหาในตาราง -->
+        <tbody>
+            <tr bgcolor="pink"><!--แถว-->
+               <td>1500215005</td>
+               <td><!--กำหนดเนื้อหาในคอลัมน์-->
+                    <img src="https://cdn.pixabay.com/photo/2017/07/28/05/12/i-phone-2547677_1280.jpg" alt="" width="200px" height="150px">
+               </td>
+               <td>iphone15</td>
+               <td>20,000.00</td>
+               <!-- หรือจะทำให้สั่งซื้อให้เป็นหนึ่งเดียว ->rowspan -->
+               <td rowspan="2">
+                <a href="#">สั่งซื้อ</a>
+               </td>
+               <!-- แถวที่2    -->
+            <tr bgcolor="green" align="center"><!--align="center"จัดให้อยู่ตรงกลาง-->
+                <td>1255220005</td>
+                <td>
+                    <img src="https://cdn.pixabay.com/photo/2023/06/18/21/52/ai-generated-8072823_1280.jpg" alt="" width="200px" height="150px">
+                </td>
+                <td>iphone16</td>
+                <td>30,000.00</td>
+           <!-- <td><a href="#">สั่งซื้อ</a> -->
+                </td>
+            </tr>
+        </tbody>
+        <!-- <tfoot></tfoot>คือแบบแสดงผลท้ายตาราง -->
+         <tfoot>
+            <tr align="right">
+                <!-- colspanจะให้ภาพพสานกันทำให้เป็นหนึ่งเดียว -->
+                <td colspan="5"><b>ราคารวม :???? </b></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tfoot>
+    </table>
+<!-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->    
+    <!-- การใช้tag <div></div>and<span></span> -->
+    <!-- <span></span>คือเอาtagหลายๆtag มาอยู่รวมกัน -->
+    <span style="color: blue;">
+        <h1>HTML5</h1>
+        <p>kongruksiam</p>
+    </span>
+    <!-- tag <div></div> -->
+    <div style="color: aqua;">
+        <h1>HTML5</h1>
+        <p>kongruksiam</p>
+    </div>
+    <!-- มาดูความแตกต่างแบบง่ายๆ พร้อมสร้างstye บน head -->
+     
+     <!-- divคือจะขึ้นบรรทัดใหม่ -->
+    <div>kongruksiam</div>
+    <div>kongruksiam</div>
+    <!-- span คือจะต่อกัน -->
+    <span>kongruksiam</span>
+    <span>kongruksiam</span>
+</body>
+</html>

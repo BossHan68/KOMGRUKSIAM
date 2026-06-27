@@ -1,0 +1,15 @@
+a{
+    background-color: orangered;
+}
+a[target]{
+    background-color: lightblue;
+    color: rgb(255, 18, 231);
+}
+a[target="_blank"]{
+    background-color: lightgreen;
+    color: rgb(0, 0, 255);
+}
+a[target="_self"]{
+    background-color: lightcoral;
+    color: rgb(255, 0, 0);
+}

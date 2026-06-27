@@ -1,0 +1,29 @@
+/* ส่วนหัวเว็บไซต์ */
+/* โครงสร้างหลัก เช่น header, footer */
+.top-header{
+    display: flex;   /* ให้ h1 กับ nav เรียงในแถวเดียว */
+    padding-left: 40px;
+    justify-content: space-between; /* h1 ซ้าย nav ขวา */
+    align-items: center;        /* จัดให้อยู่ตรงกลางแนวตั้ง */
+    background-size: cover; /* 	ขยายภาพให้ครอบคลุมพื้นที่ทั้งหมด อาจถูกครอบตัดบางส่วน */
+    color: white;
+    box-shadow: 5px 1px 45px 1px rgb(0, 162, 255);
+    line-height: 1.2px;
+    
+    
+}
+.nav-links a {
+   text-decoration: none; /*เอาออกที่ขีดเส้นใต้*/
+   color: white;           
+   font-weight: bold;     /* เพิ่มความชัด */
+   color: rgb(163, 161, 147);
+   
+}
+
+.nav-links{
+   display: flex;     /*เรียงแนวนอน (โดยอัตโนมัติ)*/
+    gap: clamp(1rem, 4vw, 3rem);    /* ช่องว่างปรับตามหน้าจอ */
+    padding-right: clamp(1rem, 5vw, 4rem); /* ระยะขอบปรับตามหน้าจอ */
+    font-size: clamp(0.8rem, 2.5vw, 1.1rem); /* ขนาดตัวอักษรปรับตามหน้าจอ */
+    
+}

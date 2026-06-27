@@ -1,0 +1,12 @@
+p{
+    background-color: green;
+}
+/* descendant selector  */
+div p{
+    background-color: greenyellow;
+}
+
+/* chil-selector  */
+div>p{
+    background-color: yellow;
+}
